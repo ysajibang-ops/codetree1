@@ -1,3 +1,4 @@
+# 입문자용
 # wjdtn=list(map(int, input().split()))
 
 # ghftn=[]
@@ -21,14 +22,15 @@
 
 
 # 고수용
-wjdtn=list(map(int, input().split()))
+wjdtn = list(map(int, input().split()))
 
-ghftn=[]
-Wkrtn=[]
+ghftn = []
+Wkrtn = []
 
-for order, val in enumerate(nums, start=1):
+for order, val in enumerate(wjdtn, start=1):
     if order % 2 != 0:
-        ghftn += val
+        ghftn.append(val)
     else:
-        Wkrtn += val
-print(abs(ghftn - Wkrtn))
+        Wkrtn.append(val)
+
+print(abs(sum(ghftn) - sum(Wkrtn)))
