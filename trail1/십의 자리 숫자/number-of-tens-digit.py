@@ -7,7 +7,7 @@ for i in fltmxm:
         break
     gkq=i//10
 
-    if gkq>=10:
+    if gkq>0:
         cnt[gkq]+=1
 
 
