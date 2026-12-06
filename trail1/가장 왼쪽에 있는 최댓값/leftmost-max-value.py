@@ -69,4 +69,13 @@ while end > 0:
 
 print(*fltmxm)
 
-        
+# 개 쉬운 방법
+# n = int(input())
+# a = list(map(int, input().split()))
+
+# # Please write your code here.
+# while len(a)>0:
+#     m = max(a)
+#     i = a.index(m)
+#     print(i+1,end=" ")
+#     a=a[:i]
