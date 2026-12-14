@@ -6,3 +6,5 @@ if text=="z":
 else:
     gkq=ord(text)+1
     print(chr(gkq))
+
+    # print(chr(ord(text)+1))
