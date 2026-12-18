@@ -9,7 +9,7 @@ def print_Wkrtn(n):
 if print_Wkrtn(n):
     print("Yes")
 else:
-    print("NO")
+    print("No")
 
 
 
